@@ -1,0 +1,21 @@
+{
+  "name": "rwhittleqelvl2",
+  "version": "1.0.0",
+  "description": "BDD repo for level 2 assesment",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:login": "cucumber-js features/login.feature",
+    "test:products": "cucumber-js features/products.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
