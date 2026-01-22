@@ -1,7 +1,7 @@
 {
   "name": "rwhittleqelvl2",
   "version": "1.0.0",
-  "description": "BDD repo for level 2 assesment",
+  "description": "BDD repo for level 2 assessment",
   "main": "index.js",
   "scripts": {
     "test": "cucumber-js",
